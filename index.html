@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Music.co</h2>
+    <nav>
+      <a class="active">Browse</a>
+      <a>Songs</a>
+      <a>Artists</a>
+      <a>Favorites</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Banner -->
+    <section class="banner" >
+         <img src="images/8.jpg" alt="music">
+      <div class="banner-text">
+        <h1>Feel the Music</h1>
+        <p>Listen to your favourite tracks anytime, anywhere.</p>
+      </div>
+     
+    </section>
+     <!-- Controls -->
+    <div class="controls">
+      <button id="prevBtn"><i class="fas fa-backward"></i></button>
+      <button id="playBtn"><i class="fas fa-play"></i></button>
+      <button id="nextBtn"><i class="fas fa-forward"></i></button>
+      <input type="range" id="progress" min="0" max="100" value="0">
+      <input type="range" id="volume" min="0" max="1" step="0.01">
+    </div>
+
+    <audio id="audio"></audio>
+
+    <!-- Playlist -->
+    <section class="section">
+      <h3>Popular Playlist</h3>
+      <div class="playlists">
+        <div class="card" data-index="0"><img src="images/1.jpg"><span>Song 1</span></div>
+        <div class="card" data-index="1"><img src="images/2.jpg"><span>Song 2</span></div>
+        <div class="card" data-index="2"><img src="images/3.jpg"><span>Song 3</span></div>
+        <div class="card" data-index="3"><img src="images/4.jpg"><span>Song 4</span></div>
+        <div class="card" data-index="4"><img src="images/5.jpg"><span>Song 5</span></div>
+        <div class="card" data-index="5"><img src="images/6.jpg"><span>Song 6</span></div>
+        <div class="card" data-index="6"><img src="images/7.jpg"><span>Song 7</span></div>
+        <div class="card" data-index="7"><img src="images/8.jpg"><span>Song 8</span></div>
+        <div class="card" data-index="8"><img src="images/9.jpg"><span>Song 9</span></div>
+        <div class="card" data-index="9"><img src="images/10.jpg"><span>Song 10</span></div>
+        <div class="card" data-index="10"><img src="images/11.jpg"><span>Song 11</span></div>
+        <div class="card" data-index="11"><img src="images/12.jpg"><span>Song 12</span></div>
+        <div class="card" data-index="12"><img src="images/13.jpg"><span>Song 13</span></div>
+        <div class="card" data-index="13"><img src="images/14.jpg"><span>Song 14</span></div>
+      </div>
+    </section>
+
+   
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
